@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خلاصه‌ساز - Sama Smart Study</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="Logo.png" alt="Logo">
+      <div class="logo-text">Sama Smart Study</div>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">خانه</a>
+      <a href="tools.html" class="nav-link">ابزارها</a>
+      <a href="about.html" class="nav-link">درباره پروژه</a>
+      <a href="about.html" class="login-btn">ورود</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="menu-overlay"></div>
+  </header>
+
+  <section class="tools-section fade-up">
+    <h2>خلاصه‌ساز متن</h2>
+    <div class="tool-card">
+      <textarea id="summaryInput" placeholder="متن درس یا مقاله را وارد کنید..."></textarea>
+      <button onclick="runSummary()">پردازش خلاصه</button>
+      <div class="result-box" id="summaryResult"></div>
+    </div>
+  </section>
+
+  <div class="ai-loader" id="aiLoader">
+    <div class="loader-box">
+      <div class="brain"></div>
+      <p id="aiText">در حال پردازش هوشمند...</p>
+    </div>
+  </div>
+
+  <footer>© 2026 Sama Smart Study | AI Powered Educational Platform</footer>
+  <div class="mouse-light"></div>
+  <script src="tools.js"></script>
+</body>
+
+</html>
